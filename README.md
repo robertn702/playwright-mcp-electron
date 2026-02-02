@@ -30,7 +30,7 @@ First, install the Playwright Electron MCP server with your client. A typical co
     "playwright-electron": {
       "command": "npx",
       "args": [
-        "@hotnsoursoup/playwright-mcp-electron@latest"
+        "@robertn702/playwright-mcp-electron@latest"
       ]
     }
   }
@@ -39,7 +39,7 @@ First, install the Playwright Electron MCP server with your client. A typical co
 
 By default, this runs in Electron mode. To use regular browser automation, add `--browser chrome` or `--browser firefox`.
 
-[<img src="https://img.shields.io/badge/VS_Code-VS_Code?style=flat-square&label=Install%20Server&color=0098FF" alt="Install in VS Code">](https://insiders.vscode.dev/redirect?url=vscode%3Amcp%2Finstall%3F%257B%2522name%2522%253A%2522playwright-electron%2522%252C%2522command%2522%253A%2522npx%2522%252C%2522args%2522%253A%255B%2522%2540hotnsoursoup%252Fplaywright-mcp-electron%2540latest%2522%255D%257D) [<img alt="Install in VS Code Insiders" src="https://img.shields.io/badge/VS_Code_Insiders-VS_Code_Insiders?style=flat-square&label=Install%20Server&color=24bfa5">](https://insiders.vscode.dev/redirect?url=vscode-insiders%3Amcp%2Finstall%3F%257B%2522name%2522%253A%2522playwright-electron%2522%252C%2522command%2522%253A%2522npx%2522%252C%2522args%2522%253A%255B%2522%2540hotnsoursoup%252Fplaywright-mcp-electron%2540latest%2522%255D%257D)
+[<img src="https://img.shields.io/badge/VS_Code-VS_Code?style=flat-square&label=Install%20Server&color=0098FF" alt="Install in VS Code">](https://insiders.vscode.dev/redirect?url=vscode%3Amcp%2Finstall%3F%257B%2522name%2522%253A%2522playwright-electron%2522%252C%2522command%2522%253A%2522npx%2522%252C%2522args%2522%253A%255B%2522%2540robertn702%252Fplaywright-mcp-electron%2540latest%2522%255D%257D) [<img alt="Install in VS Code Insiders" src="https://img.shields.io/badge/VS_Code_Insiders-VS_Code_Insiders?style=flat-square&label=Install%20Server&color=24bfa5">](https://insiders.vscode.dev/redirect?url=vscode-insiders%3Amcp%2Finstall%3F%257B%2522name%2522%253A%2522playwright-electron%2522%252C%2522command%2522%253A%2522npx%2522%252C%2522args%2522%253A%255B%2522%2540robertn702%252Fplaywright-mcp-electron%2540latest%2522%255D%257D)
 
 
 <details><summary><b>Install in VS Code</b></summary>
@@ -48,7 +48,7 @@ You can also install the Playwright MCP server using the VS Code CLI:
 
 ```bash
 # For VS Code
-code --add-mcp '{"name":"playwright-electron","command":"npx","args":["@hotnsoursoup/playwright-mcp-electron@latest"]}'
+code --add-mcp '{"name":"playwright-electron","command":"npx","args":["@robertn702/playwright-mcp-electron@latest"]}'
 ```
 
 After installation, the Playwright Electron MCP server will be available for use with your GitHub Copilot agent in VS Code.
@@ -63,7 +63,7 @@ After installation, the Playwright Electron MCP server will be available for use
 
 #### Or install manually:
 
-Go to `Cursor Settings` -> `MCP` -> `Add new MCP Server`. Name to your liking, use `command` type with the command `npx @hotnsoursoup/playwright-mcp-electron`. You can also verify config or add command like arguments via clicking `Edit`.
+Go to `Cursor Settings` -> `MCP` -> `Add new MCP Server`. Name to your liking, use `command` type with the command `npx @robertn702/playwright-mcp-electron`. You can also verify config or add command like arguments via clicking `Edit`.
 
 ```js
 {
@@ -71,7 +71,7 @@ Go to `Cursor Settings` -> `MCP` -> `Add new MCP Server`. Name to your liking, u
     "playwright": {
       "command": "npx",
       "args": [
-        "@hotnsoursoup/playwright-mcp-electron@latest"
+        "@robertn702/playwright-mcp-electron@latest"
       ]
     }
   }
@@ -90,7 +90,7 @@ Follow Windsurf MCP [documentation](https://docs.windsurf.com/windsurf/cascade/m
     "playwright": {
       "command": "npx",
       "args": [
-        "@hotnsoursoup/playwright-mcp-electron@latest"
+        "@robertn702/playwright-mcp-electron@latest"
       ]
     }
   }
@@ -109,7 +109,7 @@ Follow the MCP install [guide](https://modelcontextprotocol.io/quickstart/user),
     "playwright-electron": {
       "command": "npx",
       "args": [
-        "@hotnsoursoup/playwright-mcp-electron@latest"
+        "@robertn702/playwright-mcp-electron@latest"
       ]
     }
   }
@@ -123,7 +123,7 @@ Follow the MCP install [guide](https://modelcontextprotocol.io/quickstart/user),
 Use the Claude Code CLI to add the Playwright Electron MCP server:
 
 ```bash
-claude mcp add playwright-electron npx @hotnsoursoup/playwright-mcp-electron@latest
+claude mcp add playwright-electron npx @robertn702/playwright-mcp-electron@latest
 ```
 </details>
 
@@ -132,11 +132,11 @@ claude mcp add playwright-electron npx @hotnsoursoup/playwright-mcp-electron@lat
 
 #### Click the button to install:
 
-[![Install in Goose](https://block.github.io/goose/img/extension-install-dark.svg)](https://block.github.io/goose/extension?cmd=npx&arg=%40hotnsoursoup%2Fplaywright-mcp-electron%40latest&id=playwright-electron&name=Playwright%20Electron&description=Interact%20with%20web%20pages%20and%20Electron%20apps%20through%20structured%20accessibility%20snapshots%20using%20Playwright)
+[![Install in Goose](https://block.github.io/goose/img/extension-install-dark.svg)](https://block.github.io/goose/extension?cmd=npx&arg=%40robertn702%2Fplaywright-mcp-electron%40latest&id=playwright-electron&name=Playwright%20Electron&description=Interact%20with%20web%20pages%20and%20Electron%20apps%20through%20structured%20accessibility%20snapshots%20using%20Playwright)
 
 #### Or install manually:
 
-Go to `Advanced settings` -> `Extensions` -> `Add custom extension`. Name to your liking, use type `STDIO`, and set the `command` to `npx @hotnsoursoup/playwright-mcp-electron`. Click "Add Extension".
+Go to `Advanced settings` -> `Extensions` -> `Add custom extension`. Name to your liking, use type `STDIO`, and set the `command` to `npx @robertn702/playwright-mcp-electron`. Click "Add Extension".
 </details>
 
 <details>
@@ -150,7 +150,7 @@ Open [Qodo Gen](https://docs.qodo.ai/qodo-documentation/qodo-gen) chat panel in 
     "playwright": {
       "command": "npx",
       "args": [
-        "@hotnsoursoup/playwright-mcp-electron@latest"
+        "@robertn702/playwright-mcp-electron@latest"
       ]
     }
   }
@@ -171,7 +171,7 @@ Follow the MCP install [guide](https://github.com/google-gemini/gemini-cli/blob/
     "playwright": {
       "command": "npx",
       "args": [
-        "@hotnsoursoup/playwright-mcp-electron@latest"
+        "@robertn702/playwright-mcp-electron@latest"
       ]
     }
   }
@@ -186,7 +186,7 @@ Playwright MCP server supports following arguments. They can be provided in the 
 <!--- Options generated by update-readme.js -->
 
 ```
-> npx @hotnsoursoup/playwright-mcp-electron@latest --help
+> npx @robertn702/playwright-mcp-electron@latest --help
   --allowed-origins <origins>  semicolon-separated list of origins to allow the
                                browser to request. Default is to allow all.
   --blocked-origins <origins>  semicolon-separated list of origins to block the
@@ -271,7 +271,7 @@ state [here](https://playwright.dev/docs/auth).
     "playwright": {
       "command": "npx",
       "args": [
-        "@hotnsoursoup/playwright-mcp-electron@latest",
+        "@robertn702/playwright-mcp-electron@latest",
         "--isolated",
         "--storage-state={path/to/storage.json}"
       ]
@@ -286,7 +286,7 @@ The Playwright MCP server can be configured using a JSON configuration file. You
 using the `--config` command line option:
 
 ```bash
-npx @hotnsoursoup/playwright-mcp-electron@latest --config path/to/config.json
+npx @robertn702/playwright-mcp-electron@latest --config path/to/config.json
 ```
 
 <details>
@@ -376,7 +376,7 @@ When running headed browser on system w/o display or from worker processes of th
 run the MCP server from environment with the DISPLAY and pass the `--port` flag to enable SSE transport.
 
 ```bash
-npx @hotnsoursoup/playwright-mcp-electron@latest --port 8931
+npx @robertn702/playwright-mcp-electron@latest --port 8931
 ```
 
 And then in MCP client config, set the `url` to the SSE endpoint:
@@ -420,7 +420,7 @@ docker build -t mcr.microsoft.com/playwright/mcp .
 ```js
 import http from 'http';
 
-import { createConnection } from '@hotnsoursoup/playwright-mcp-electron';
+import { createConnection } from '@robertn702/playwright-mcp-electron';
 import { SSEServerTransport } from '@modelcontextprotocol/sdk/server/sse.js';
 
 http.createServer(async (req, res) => {
@@ -450,7 +450,7 @@ To test an Electron app, ensure your configuration points to your app:
     "playwright-electron": {
       "command": "npx",
       "args": [
-        "@hotnsoursoup/playwright-mcp-electron@latest",
+        "@robertn702/playwright-mcp-electron@latest",
         "--executable-path", "/path/to/electron",
         "--cwd", "/path/to/your/electron/app"
       ]
@@ -514,7 +514,7 @@ To use Vision Mode, add the `--vision` flag when starting the server:
     "playwright-electron": {
       "command": "npx",
       "args": [
-        "@hotnsoursoup/playwright-mcp-electron@latest",
+        "@robertn702/playwright-mcp-electron@latest",
         "--vision"
       ]
     }

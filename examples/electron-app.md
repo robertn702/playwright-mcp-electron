@@ -12,7 +12,7 @@ First, configure the MCP to point to your Electron app:
     "playwright-electron": {
       "command": "npx",
       "args": [
-        "@hotnsoursoup/playwright-mcp-electron@latest",
+        "@robertn702/playwright-mcp-electron@latest",
         "--config", "electron-config.json"
       ]
     }
