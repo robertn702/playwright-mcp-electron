@@ -26,6 +26,7 @@ import type { ImageContent, TextContent } from '@modelcontextprotocol/sdk/types.
 import type { ModalState, Tool, ToolActionResult } from './tools/tool.js';
 import type { FullConfig } from './config.js';
 import type { BrowserContextFactory } from './browserContextFactory.js';
+import type { GeneratorJournal } from './tools/generator.js';
 
 type PendingAction = {
   dialogShown: ManualPromise<void>;
@@ -44,6 +45,7 @@ export class Context {
   private _pendingAction: PendingAction | undefined;
   private _downloads: { download: playwright.Download, finished: boolean, outputFile: string }[] = [];
   clientVersion: { name: string; version: string; } | undefined;
+  generatorJournal: GeneratorJournal | undefined;
 
   constructor(tools: Tool[], config: FullConfig, browserContextFactory: BrowserContextFactory) {
     this.tools = tools;
@@ -134,7 +136,9 @@ export class Context {
 
   async run(tool: Tool, params: Record<string, unknown> | undefined) {
     // Tab management is done outside of the action() call.
-    const toolResult = await tool.handle(this, tool.schema.inputSchema.parse(params || {}));
+    const parsedParams = params || {};
+    const intent = typeof parsedParams['intent'] === 'string' ? parsedParams['intent'] : undefined;
+    const toolResult = await tool.handle(this, tool.schema.inputSchema.parse(parsedParams));
     const { code, action, waitForNetwork, captureSnapshot, resultOverride } = toolResult;
     const racingAction = action ? () => this._raceAgainstModalDialogs(action) : undefined;
 
@@ -204,6 +208,12 @@ ${code.join('\n')}
 
     if (captureSnapshot && tab.hasSnapshot())
       result.push(tab.snapshotOrDie().text());
+
+    // Auto-log step to generator journal if intent is provided
+    if (this.generatorJournal && intent && code.length) {
+      const snapshot = captureSnapshot && tab.hasSnapshot() ? tab.snapshotOrDie().text() : undefined;
+      this.generatorJournal.logStep(intent, code.join('\n'), snapshot);
+    }
 
     const content = actionResult?.content ?? [];
 
