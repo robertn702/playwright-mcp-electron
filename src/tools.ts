@@ -28,6 +28,7 @@ import snapshot from './tools/snapshot.js';
 import tabs from './tools/tabs.js';
 import screenshot from './tools/screenshot.js';
 import testing from './tools/testing.js';
+import generator from './tools/generator.js';
 import vision from './tools/vision.js';
 import wait from './tools/wait.js';
 
@@ -48,6 +49,7 @@ export const snapshotTools: Tool<any>[] = [
   ...snapshot,
   ...tabs(true),
   ...testing,
+  ...generator,
   ...wait(true),
 ];
 
@@ -64,6 +66,7 @@ export const visionTools: Tool<any>[] = [
   ...pdf,
   ...tabs(false),
   ...testing,
+  ...generator,
   ...vision,
   ...wait(false),
 ];
